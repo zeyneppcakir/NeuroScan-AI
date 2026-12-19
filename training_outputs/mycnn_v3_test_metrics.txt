@@ -1,0 +1,60 @@
+MyCNN v3 (training/train_mycnn.py)
+Classes (0=hemorrhage, 1=no_hemorrhage): ['hemorrhage', 'no_hemorrhage']
+Chosen threshold (F1-optimal on validation probabilities): 0.360000
+
+=== Validation @ chosen threshold ===
+{
+  "accuracy": 0.9666666666666667,
+  "precision_hemorrhage": 0.9375,
+  "recall_hemorrhage": 1.0,
+  "f1_hemorrhage": 0.967741935483871,
+  "specificity": 0.9333333333333333,
+  "false_positive_rate": 0.06666666666666667,
+  "confusion_matrix": [
+    [
+      15,
+      0
+    ],
+    [
+      1,
+      14
+    ]
+  ],
+  "cm_tp": 15,
+  "cm_fn": 0,
+  "cm_fp": 1,
+  "cm_tn": 14
+}
+
+=== Test @ chosen threshold ===
+{
+  "accuracy": 0.8666666666666667,
+  "precision_hemorrhage": 0.7894736842105263,
+  "recall_hemorrhage": 1.0,
+  "f1_hemorrhage": 0.8823529411764706,
+  "specificity": 0.7333333333333333,
+  "false_positive_rate": 0.26666666666666666,
+  "confusion_matrix": [
+    [
+      15,
+      0
+    ],
+    [
+      4,
+      11
+    ]
+  ],
+  "cm_tp": 15,
+  "cm_fn": 0,
+  "cm_fp": 4,
+  "cm_tn": 11
+}
+
+               precision    recall  f1-score   support
+
+   hemorrhage     0.7895    1.0000    0.8824        15
+no_hemorrhage     1.0000    0.7333    0.8462        15
+
+     accuracy                         0.8667        30
+    macro avg     0.8947    0.8667    0.8643        30
+ weighted avg     0.8947    0.8667    0.8643        30

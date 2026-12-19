@@ -1,0 +1,18 @@
+ResNet-18 (training/train_resnet18.py)
+Classes: ['hemorrhage', 'no_hemorrhage']
+
+Accuracy: 0.933333
+Precision (hem): 1.000000
+Recall (hem): 0.866667
+
+[[13  2]
+ [ 0 15]]
+
+               precision    recall  f1-score   support
+
+   hemorrhage       1.00      0.87      0.93        15
+no_hemorrhage       0.88      1.00      0.94        15
+
+     accuracy                           0.93        30
+    macro avg       0.94      0.93      0.93        30
+ weighted avg       0.94      0.93      0.93        30
