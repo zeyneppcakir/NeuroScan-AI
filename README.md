@@ -6,6 +6,8 @@ NeuroScan-AI is an academic deep learning project designed to detect intracrania
 
 The project compares two convolutional neural network architectures, ResNet-18 and MyCNN v3, and integrates model inference into a web-based application.
 
+Developed as part of an undergraduate Deep Learning course at Düzce University, with individual experimentation and collaborative development.
+
 ## Features
 
 - Brain CT image classification
